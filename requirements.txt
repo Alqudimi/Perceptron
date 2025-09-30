@@ -1,0 +1,13 @@
+# Advanced Perceptron Neural Network Library
+# Pure Python implementation with no external dependencies
+# Requires Python 3.7 or higher
+
+# No external dependencies required
+# This library is built using only Python standard library modules:
+# - math (for mathematical operations)
+# - random (for weight initialization and dropout)
+# - json (for model serialization)
+# - logging (for structured logging)
+# - time (for performance tracking)
+# - datetime (for timestamps)
+# - enum (for type-safe enumerations)
