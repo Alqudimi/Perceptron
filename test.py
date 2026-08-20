@@ -1,12 +1,12 @@
 import sys
-from experiments.test_features import run_all_tests
-from experiments.benchmark import (
+from perceptron.experiments.test_features import run_all_tests
+from perceptron.experiments.benchmark import (
     performance_benchmark,
     optimizer_comparison,
     activation_comparison,
     benchmark_scalability
 )
-from utils.logger import logger
+from perceptron.utils.logger import logger
 
 
 def run_unit_tests():

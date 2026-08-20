@@ -1,13 +1,13 @@
-from layers.perceptron import Perceptron
-from core.activations import ActivationFunction
-from core.optimizers import Optimizer
-from core.losses import LossFunction
-from core.regularizers import Regularization
-from training.callbacks import EarlyStopping, LearningRateScheduler, ModelCheckpoint
-from utils.saver import save_model, load_model
-from utils.logger import logger
-from experiments.benchmark import performance_benchmark
-from experiments.test_features import test_advanced_features
+from perceptron.layers.perceptron import Perceptron
+from perceptron.core.activations import ActivationFunction
+from perceptron.core.optimizers import Optimizer
+from perceptron.core.losses import LossFunction
+from perceptron.core.regularizers import Regularization
+from perceptron.training.callbacks import EarlyStopping, LearningRateScheduler, ModelCheckpoint
+from perceptron.utils.saver import save_model, load_model
+from perceptron.utils.logger import logger
+from perceptron.experiments.benchmark import performance_benchmark
+from perceptron.experiments.test_features import test_advanced_features
 
 
 def main():
