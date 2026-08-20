@@ -2,7 +2,7 @@
 
 A professional-grade neural network library implementing an advanced single-layer perceptron from scratch in pure Python. This library provides a comprehensive machine learning framework with support for multiple activation functions, optimizers, loss functions, regularization techniques, and advanced training utilities.
 
-## 🌟 Features
+## ًںŒں Features
 
 ### Core Components
 - **8 Activation Functions**: Step, Sigmoid, Tanh, ReLU, Leaky ReLU, ELU, Swish, Softmax
@@ -19,7 +19,7 @@ A professional-grade neural network library implementing an advanced single-laye
 - **Model Persistence**: Save/load models in JSON format
 - **Performance Benchmarking**: Compare configurations and optimizers
 
-## 📦 Installation
+## ًں“¦ Installation
 
 This library has **no external dependencies** and uses only Python standard library. Simply clone or download the repository:
 
@@ -30,7 +30,7 @@ cd advanced_perceptron
 
 **Requirements**: Python 3.7 or higher
 
-## 🚀 Quick Start
+## ًںڑ€ Quick Start
 
 ### Basic Usage
 
@@ -111,7 +111,7 @@ save_model(model, 'my_model.json')
 loaded_model = load_model('my_model.json', Perceptron)
 ```
 
-## 📊 Running Examples
+## ًں“ٹ Running Examples
 
 ### Run Full Demonstration
 ```bash
@@ -138,31 +138,31 @@ Comprehensive tests for all features including:
 - Model persistence
 - Performance benchmarks
 
-## 📁 Project Structure
+## ًں“پ Project Structure
 
 ```
 advanced_perceptron/
-├─┄1�7 core/                   # Core neural network components
-┄1�7   ├─┄1�7 activations.py     # Activation functions
-┄1�7   ├─┄1�7 losses.py          # Loss functions
-┄1�7   ├─┄1�7 optimizers.py      # Optimization algorithms
-┄1�7   └─┄1�7 regularizers.py    # Regularization techniques
-├─┄1�7 layers/                 # Model layers
-┄1�7   └─┄1�7 perceptron.py      # Perceptron implementation
-├─┄1�7 training/               # Training infrastructure
-┄1�7   ├─┄1�7 trainer.py         # Training orchestration
-┄1�7   ├─┄1�7 history.py         # Metrics tracking
-┄1�7   └─┄1�7 callbacks.py       # Training callbacks
-├─┄1�7 utils/                  # Utility functions
-┄1�7   ├─┄1�7 initializer.py     # Weight initialization
-┄1�7   ├─┄1�7 saver.py           # Model persistence
-┄1�7   └─┄1�7 logger.py          # Logging utilities
-└─┄1�7 experiments/            # Testing and benchmarking
-    ├─┄1�7 benchmark.py       # Performance benchmarks
-    └─┄1�7 test_features.py   # Unit tests
+â”œâ”€â”„1¤7 core/                   # Core neural network components
+â”„1¤7   â”œâ”€â”„1¤7 activations.py     # Activation functions
+â”„1¤7   â”œâ”€â”„1¤7 losses.py          # Loss functions
+â”„1¤7   â”œâ”€â”„1¤7 optimizers.py      # Optimization algorithms
+â”„1¤7   â””â”€â”„1¤7 regularizers.py    # Regularization techniques
+â”œâ”€â”„1¤7 layers/                 # Model layers
+â”„1¤7   â””â”€â”„1¤7 perceptron.py      # Perceptron implementation
+â”œâ”€â”„1¤7 training/               # Training infrastructure
+â”„1¤7   â”œâ”€â”„1¤7 trainer.py         # Training orchestration
+â”„1¤7   â”œâ”€â”„1¤7 history.py         # Metrics tracking
+â”„1¤7   â””â”€â”„1¤7 callbacks.py       # Training callbacks
+â”œâ”€â”„1¤7 utils/                  # Utility functions
+â”„1¤7   â”œâ”€â”„1¤7 initializer.py     # Weight initialization
+â”„1¤7   â”œâ”€â”„1¤7 saver.py           # Model persistence
+â”„1¤7   â””â”€â”„1¤7 logger.py          # Logging utilities
+â””â”€â”„1¤7 experiments/            # Testing and benchmarking
+    â”œâ”€â”„1¤7 benchmark.py       # Performance benchmarks
+    â””â”€â”„1¤7 test_features.py   # Unit tests
 ```
 
-## 🎯 Key Concepts
+## ًںژ¯ Key Concepts
 
 ### Activation Functions
 Control the output of neurons and introduce non-linearity:
@@ -186,7 +186,7 @@ Techniques to prevent overfitting:
 - **Dropout**: Randomly drops neurons during training
 - **Batch Normalization**: Normalizes layer inputs
 
-## 🔬 Performance Benchmarking
+## ًں”¬ Performance Benchmarking
 
 The library includes comprehensive benchmarking tools:
 
@@ -202,7 +202,7 @@ results = performance_benchmark(
 )
 ```
 
-## 📚 Documentation
+## ًں“ڑ Documentation
 
 Comprehensive documentation is available in the `docs/` folder (in Arabic):
 - Architecture overview
@@ -211,32 +211,32 @@ Comprehensive documentation is available in the `docs/` folder (in Arabic):
 - Usage examples
 - API reference
 
-## 🧪 Testing
+## ًں§ھ Testing
 
 All components are thoroughly tested:
-- ✄1�7 All activation functions
-- ✄1�7 All optimizers
-- ✄1�7 All loss functions
-- ✄1�7 Regularization techniques
-- ✄1�7 Batch normalization
-- ✄1�7 Dropout
-- ✄1�7 Training callbacks
-- ✄1�7 Model persistence
+- âœ„1¤7 All activation functions
+- âœ„1¤7 All optimizers
+- âœ„1¤7 All loss functions
+- âœ„1¤7 Regularization techniques
+- âœ„1¤7 Batch normalization
+- âœ„1¤7 Dropout
+- âœ„1¤7 Training callbacks
+- âœ„1¤7 Model persistence
 
 Run tests with:
 ```bash
 python3 test.py
 ```
 
-## 🤝 Contributing
+## ًں¤‌ Contributing
 
 This is an educational implementation designed to demonstrate fundamental neural network concepts. Contributions for improvements are welcome!
 
-## 📄 License
+## ًں“„ License
 
 This project is provided as-is for educational purposes.
 
-## 🎓 Educational Purpose
+## ًںژ“ Educational Purpose
 
 This library is built from scratch using only Python's standard library to demonstrate:
 - How neural networks work under the hood
@@ -246,6 +246,6 @@ This library is built from scratch using only Python's standard library to demon
 
 Perfect for students and researchers who want to understand the mathematics and implementation details behind neural networks!
 
-## 📧 Support
+## ًں“§ Support
 
 For questions, issues, or suggestions, please refer to the documentation in the `docs/` folder.
